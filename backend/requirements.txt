@@ -1,0 +1,13 @@
+# Minimum versions; newer ones are fine (and needed on the newest Python releases)
+fastapi>=0.115
+uvicorn[standard]>=0.34
+SQLAlchemy>=2.0.36
+PyMySQL>=1.1.1
+cryptography>=44.0
+pydantic>=2.10
+pydantic-settings>=2.7
+python-dotenv>=1.0
+APScheduler>=3.11,<4
+google-genai>=1.2
+tzdata>=2024.2
+httpx>=0.28
